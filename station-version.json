@@ -1,9 +1,9 @@
 {
-  "version": "0.0.11",
-  "notes": "Громкость: MPRIS не откатывает Master с панели; volume-sync пишет authority.",
-  "core_url": "https://github.com/Jidos86/station2-kit/releases/latest/download/station-core.tar",
-  "core_sha256": "2da2f166538c11b78388ec1d29db100000ba77201a0ca3421bb9334bd5700095",
-  "blobs_url": "",
-  "blobs_sha256": "",
-  "catalog_url": "https://github.com/Jidos86/station2-kit/releases/latest/download/catalog.json"
+    "version":  "0.0.12",
+    "blobs_sha256":  "",
+    "core_url":  "https://github.com/Jidos86/station2-kit/releases/latest/download/station-core.tar",
+    "blobs_url":  "",
+    "catalog_url":  "https://github.com/Jidos86/station2-kit/releases/latest/download/catalog.json",
+    "core_sha256":  "cf7c55b15b4f2c83d4b0b74f9aab29d04590b9936065cf0e16e6872c620dc9e9",
+    "notes":  "Spotify source fixed at 100%; Alice Master controls speaker volume. Soloist startup lock and shared SSH host key."
 }
