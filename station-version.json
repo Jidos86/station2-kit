@@ -5,5 +5,5 @@
     "blobs_url":  "",
     "catalog_url":  "https://github.com/Jidos86/station2-kit/releases/latest/download/catalog.json",
     "core_sha256":  "cf7c55b15b4f2c83d4b0b74f9aab29d04590b9936065cf0e16e6872c620dc9e9",
-    "notes":  "Spotify source fixed at 100%; Alice Master controls speaker volume. Soloist startup lock and shared SSH host key."
+    "notes":  "Spotify source fixed at 100%; Alice Master controls speaker volume. Soloist startup lock and shared SSH host key. Reboot the station once after panel update to restart active services."
 }
